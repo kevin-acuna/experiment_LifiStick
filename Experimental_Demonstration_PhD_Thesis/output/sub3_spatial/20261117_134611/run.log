@@ -1,0 +1,1778 @@
+
+Session folder: output/sub3_spatial/20261117_134611
+Console log:    output/sub3_spatial/20261117_134611/run.log
+
+
+#########################################################
+# POINT 1/1800   target = (-1.4, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 2/1800   target = (-1.2, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 3/1800   target = (-1, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 4/1800   target = (-0.8, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 5/1800   target = (-0.6, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 6/1800   target = (-0.4, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 7/1800   target = (-0.2, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 8/1800   target = (0, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 9/1800   target = (0.2, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 10/1800   target = (0.4, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 11/1800   target = (0.6, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 12/1800   target = (0.8, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 13/1800   target = (1, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 14/1800   target = (1.2, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 15/1800   target = (1.4, -1.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 16/1800   target = (1.4, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 17/1800   target = (1.2, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 18/1800   target = (1, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[13:46:20] Point 19/1800 already marked done -> skip.
+[13:46:20] Point 20/1800 already marked done -> skip.
+[13:46:20] Point 21/1800 already marked done -> skip.
+[13:46:20] Point 22/1800 already marked done -> skip.
+[13:46:20] Point 23/1800 already marked done -> skip.
+[13:46:20] Point 24/1800 already marked done -> skip.
+[13:46:20] Point 25/1800 already marked done -> skip.
+
+#########################################################
+# POINT 26/1800   target = (-0.6, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 27/1800   target = (-0.8, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 28/1800   target = (-1, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 29/1800   target = (-1.2, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 30/1800   target = (-1.4, -1.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 31/1800   target = (-1.4, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 32/1800   target = (-1.2, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 33/1800   target = (-1, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 34/1800   target = (-0.8, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 35/1800   target = (-0.6, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 36/1800   target = (-0.4, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 37/1800   target = (-0.2, -1, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[13:46:20] Point 38/1800 already marked done -> skip.
+[13:46:20] Point 39/1800 already marked done -> skip.
+[13:46:20] Point 40/1800 already marked done -> skip.
+[13:46:20] Point 41/1800 already marked done -> skip.
+[13:46:20] Point 42/1800 already marked done -> skip.
+[13:46:20] Point 43/1800 already marked done -> skip.
+[13:46:20] Point 44/1800 already marked done -> skip.
+[13:46:20] Point 45/1800 already marked done -> skip.
+[13:46:20] Point 46/1800 already marked done -> skip.
+[13:46:20] Point 47/1800 already marked done -> skip.
+[13:46:20] Point 48/1800 already marked done -> skip.
+[13:46:20] Point 49/1800 already marked done -> skip.
+[13:46:20] Point 50/1800 already marked done -> skip.
+[13:46:20] Point 51/1800 already marked done -> skip.
+[13:46:20] Point 52/1800 already marked done -> skip.
+[13:46:20] Point 53/1800 already marked done -> skip.
+[13:46:20] Point 54/1800 already marked done -> skip.
+[13:46:20] Point 55/1800 already marked done -> skip.
+
+#########################################################
+# POINT 56/1800   target = (-0.6, -0.8, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 57/1800   target = (-0.8, -0.8, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 58/1800   target = (-1, -0.8, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 59/1800   target = (-1.2, -0.8, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 60/1800   target = (-1.4, -0.8, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 61/1800   target = (-1.4, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 62/1800   target = (-1.2, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 63/1800   target = (-1, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 64/1800   target = (-0.8, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 65/1800   target = (-0.6, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 66/1800   target = (-0.4, -0.6, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[13:46:20] Point 67/1800 already marked done -> skip.
+[13:46:20] Point 68/1800 already marked done -> skip.
+[13:46:20] Point 69/1800 already marked done -> skip.
+[13:46:20] Point 70/1800 already marked done -> skip.
+[13:46:20] Point 71/1800 already marked done -> skip.
+[13:46:20] Point 72/1800 already marked done -> skip.
+[13:46:20] Point 73/1800 already marked done -> skip.
+[13:46:20] Point 74/1800 already marked done -> skip.
+[13:46:20] Point 75/1800 already marked done -> skip.
+[13:46:20] Point 76/1800 already marked done -> skip.
+[13:46:20] Point 77/1800 already marked done -> skip.
+[13:46:20] Point 78/1800 already marked done -> skip.
+[13:46:20] Point 79/1800 already marked done -> skip.
+[13:46:20] Point 80/1800 already marked done -> skip.
+[13:46:20] Point 81/1800 already marked done -> skip.
+[13:46:20] Point 82/1800 already marked done -> skip.
+[13:46:20] Point 83/1800 already marked done -> skip.
+[13:46:20] Point 84/1800 already marked done -> skip.
+
+#########################################################
+# POINT 85/1800   target = (-0.4, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 86/1800   target = (-0.6, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 87/1800   target = (-0.8, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 88/1800   target = (-1, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 89/1800   target = (-1.2, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 90/1800   target = (-1.4, -0.4, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 91/1800   target = (-1.4, -0.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 92/1800   target = (-1.2, -0.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 93/1800   target = (-1, -0.2, 1.1)
+#########################################################
+[13:46:20] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_1
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[13:46:20] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.567924 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.722900 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.333026 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.119951 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.098007 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.397334 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.684421 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.266707 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.209639 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.850550 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.195889 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.348479 V
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[13:48:01] Tilt scan 1/3: PD theta=6.80195 deg, az=141.528 deg
+[Info] Sending tilt command: theta=6.80195 deg, az=141.528 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.496995 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.484548 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.292123 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.105820 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.092964 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.363215 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.329533 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.094335 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.179734 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.737621 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.181747 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.301050 V
+[13:49:44] Tilt scan 2/3: PD theta=2.95267 deg, az=150.837 deg
+[Info] Sending tilt command: theta=2.95267 deg, az=150.837 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.536728 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.617068 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.314601 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.112781 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.095577 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.383296 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.530410 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.190145 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.195446 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.800676 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.189796 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.326268 V
+[13:51:27] Tilt scan 3/3: PD theta=1.09808 deg, az=229.599 deg
+[Info] Sending tilt command: theta=1.09808 deg, az=229.599 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.560920 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.698024 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.327918 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.117499 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.097389 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.395058 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.652876 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.249223 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.205789 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.839839 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.194371 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.342818 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[13:53:10] POINT 93/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 94/1800   target = (-0.8, -0.2, 1.1)
+#########################################################
+[13:53:10] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_2
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[13:53:10] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.186877 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.994225 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.751396 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.163417 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.156433 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.506570 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.514438 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.863630 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.278648 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.761718 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.270406 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.577181 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.27133 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[13:54:53] Tilt scan 1/3: PD theta=4.80258 deg, az=61.7007 deg
+[Info] Sending tilt command: theta=4.80258 deg, az=61.7007 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.274672 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.216747 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.801872 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.172734 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.170700 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.546278 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.770117 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.981478 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.287496 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.891918 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.293568 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.603263 V
+[13:56:36] Tilt scan 2/3: PD theta=2.16795 deg, az=188.497 deg
+[Info] Sending tilt command: theta=2.16795 deg, az=188.497 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.146917 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.887350 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.725095 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.157430 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.152754 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.494873 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.395846 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.797868 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.268154 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.701033 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.264107 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.555596 V
+[13:58:19] Tilt scan 3/3: PD theta=11.2317 deg, az=299.413 deg
+[Info] Sending tilt command: theta=11.2317 deg, az=299.413 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.237364 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.135571 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.787520 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.173067 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.155918 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.513158 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.666795 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.958771 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.306803 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.844612 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.271964 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.618723 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:00:01] POINT 94/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 95/1800   target = (-0.6, -0.2, 1.1)
+#########################################################
+[14:00:01] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 96/1800   target = (-0.4, -0.2, 1.1)
+#########################################################
+[14:00:01] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[14:00:01] Point 97/1800 already marked done -> skip.
+[14:00:01] Point 98/1800 already marked done -> skip.
+[14:00:01] Point 99/1800 already marked done -> skip.
+[14:00:01] Point 100/1800 already marked done -> skip.
+[14:00:01] Point 101/1800 already marked done -> skip.
+[14:00:01] Point 102/1800 already marked done -> skip.
+[14:00:01] Point 103/1800 already marked done -> skip.
+[14:00:01] Point 104/1800 already marked done -> skip.
+[14:00:01] Point 105/1800 already marked done -> skip.
+[14:00:01] Point 106/1800 already marked done -> skip.
+[14:00:01] Point 107/1800 already marked done -> skip.
+[14:00:01] Point 108/1800 already marked done -> skip.
+[14:00:01] Point 109/1800 already marked done -> skip.
+[14:00:01] Point 110/1800 already marked done -> skip.
+[14:00:01] Point 111/1800 already marked done -> skip.
+[14:00:01] Point 112/1800 already marked done -> skip.
+[14:00:01] Point 113/1800 already marked done -> skip.
+[14:00:01] Point 114/1800 already marked done -> skip.
+
+#########################################################
+# POINT 115/1800   target = (-0.4, 0, 1.1)
+#########################################################
+[14:00:01] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_3
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:00:01] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.864423 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 7.827154 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 4.280494 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.542434 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.508159 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.508654 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.637646 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.510422 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.486006 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 6.612328 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.836546 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.799518 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 4.85061 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:01:44] Tilt scan 1/3: PD theta=10.7878 deg, az=218.199 deg
+[Info] Sending tilt command: theta=10.7878 deg, az=218.199 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.478255 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 7.302811 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 3.994971 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.503188 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.469719 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.417153 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.343886 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.420832 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.459473 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 6.168155 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.783271 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.756432 V
+[14:03:27] Tilt scan 2/3: PD theta=5.88172 deg, az=64.5991 deg
+[Info] Sending tilt command: theta=5.88172 deg, az=64.5991 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.960718 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 7.943130 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 4.342265 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.551177 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.524306 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.544220 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.707571 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.513807 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.482333 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 6.709302 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.861490 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.797179 V
+[14:05:10] Tilt scan 3/3: PD theta=8.00904 deg, az=273.981 deg
+[Info] Sending tilt command: theta=8.00904 deg, az=273.981 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.897183 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 7.870166 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 4.309051 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.545774 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.502150 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.510201 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.663461 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.523325 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.498684 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 6.648998 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.834337 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.814157 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:06:53] POINT 115/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 116/1800   target = (-0.6, 0, 1.1)
+#########################################################
+[14:06:53] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_4
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:06:53] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.361446 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 5.189246 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.908785 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.217090 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.387158 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.400968 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.740746 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.443410 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.364543 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.811491 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.561669 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.551544 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 2.80084 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:08:36] Tilt scan 1/3: PD theta=7.75434 deg, az=250.283 deg
+[Info] Sending tilt command: theta=7.75434 deg, az=250.283 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.235835 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 5.000241 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.840584 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.209751 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.367361 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.348021 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.573568 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.404273 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.360631 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.674484 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.536332 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.543526 V
+[14:10:19] Tilt scan 2/3: PD theta=13.1337 deg, az=46.4602 deg
+[Info] Sending tilt command: theta=13.1337 deg, az=46.4602 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.784534 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 5.831340 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 2.146920 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.245633 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.443560 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.567672 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 5.300018 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.586527 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.394319 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 4.291737 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.635604 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.596274 V
+[14:12:02] Tilt scan 3/3: PD theta=5.67054 deg, az=97.7115 deg
+[Info] Sending tilt command: theta=5.67054 deg, az=97.7115 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.316132 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 5.110387 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.877103 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.212918 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.390512 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.398390 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.677690 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.408679 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.348931 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.756749 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.565120 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.532231 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:13:45] POINT 116/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 117/1800   target = (-0.8, 0, 1.1)
+#########################################################
+[14:13:45] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_5
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:13:45] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.697263 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.077699 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.706127 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.154319 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.239921 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.078893 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.956485 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.149531 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.238485 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.956039 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.368993 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.372278 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 2.11155 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:15:28] Tilt scan 1/3: PD theta=4.97321 deg, az=43.7758 deg
+[Info] Sending tilt command: theta=4.97321 deg, az=43.7758 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.817774 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.292430 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.750817 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.164429 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.259830 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.156919 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.229578 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.209807 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.245189 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.091376 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.397395 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.384461 V
+[14:17:11] Tilt scan 2/3: PD theta=10.7317 deg, az=7.22729 deg
+[Info] Sending tilt command: theta=10.7317 deg, az=7.22729 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 2.059302 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.741188 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.850212 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.185291 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.285619 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.286112 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.780957 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.368810 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.281894 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.375877 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.435782 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.435912 V
+[14:18:54] Tilt scan 3/3: PD theta=0.208453 deg, az=338.661 deg
+[Info] Sending tilt command: theta=0.208453 deg, az=338.661 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.713909 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.103914 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.710856 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.155212 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.243291 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.092493 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.993501 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 1.153885 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.237574 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.973331 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.373967 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.371698 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:20:38] POINT 117/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 118/1800   target = (-1, 0, 1.1)
+#########################################################
+[14:20:38] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_6
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:20:38] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.788793 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.753708 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.321002 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.123994 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.133463 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.750191 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.968490 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.837261 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.132609 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.928083 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.241866 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.258593 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.32399 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:22:20] Tilt scan 1/3: PD theta=1.54621 deg, az=17.7437 deg
+[Info] Sending tilt command: theta=1.54621 deg, az=17.7437 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.824234 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.833047 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.332809 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.128276 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.139493 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.784868 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.102293 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.865747 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.133812 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.967911 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.252755 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.264033 V
+[14:24:03] Tilt scan 2/3: PD theta=3.64049 deg, az=334.779 deg
+[Info] Sending tilt command: theta=3.64049 deg, az=334.779 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.860514 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.918745 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.346546 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.134216 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.142857 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.814791 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.244580 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.904804 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.140701 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.012497 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.259952 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.276213 V
+[14:25:47] Tilt scan 3/3: PD theta=2.98781 deg, az=160.787 deg
+[Info] Sending tilt command: theta=2.98781 deg, az=160.787 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.728035 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.610816 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.298243 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.115453 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.127578 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 0.700876 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.735196 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.772008 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.122296 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.854548 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.229518 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.239464 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:27:30] POINT 118/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 119/1800   target = (-1.2, 0, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 120/1800   target = (-1.4, 0, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 121/1800   target = (-1.4, 0.2, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 122/1800   target = (-1.2, 0.2, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 123/1800   target = (-1, 0.2, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 124/1800   target = (-0.8, 0.2, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 125/1800   target = (-0.6, 0.2, 1.1)
+#########################################################
+[14:27:30] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_7
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:27:30] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.668091 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 4.144948 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.426034 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.302197 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.393439 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.588999 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.324906 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.635398 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.251659 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.372512 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.091966 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.363719 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 2.87930 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:29:13] Tilt scan 1/3: PD theta=10.5495 deg, az=4.69984 deg
+[Info] Sending tilt command: theta=10.5495 deg, az=4.69984 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 4.153319 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 4.688924 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.614036 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.343674 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.443202 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.908433 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.863708 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.698933 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.283088 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.819513 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.227699 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.402402 V
+[14:30:56] Tilt scan 2/3: PD theta=14.3017 deg, az=162.972 deg
+[Info] Sending tilt command: theta=14.3017 deg, az=162.972 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 2.902049 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.269633 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.130369 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.239020 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.325844 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.085463 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.441236 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.515377 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.199590 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.662380 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 0.889051 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.293143 V
+[14:32:39] Tilt scan 3/3: PD theta=7.59374 deg, az=323.393 deg
+[Info] Sending tilt command: theta=7.59374 deg, az=323.393 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.985438 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 4.499993 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.546522 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.328440 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.422624 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.802482 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 4.683033 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.681834 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.274584 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.663095 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.180348 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.393468 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:34:22] POINT 125/1800 COMPLETED and marked done in the positions file.
+[14:34:22] Point 126/1800 already marked done -> skip.
+[14:34:22] Point 127/1800 already marked done -> skip.
+[14:34:22] Point 128/1800 already marked done -> skip.
+[14:34:22] Point 129/1800 already marked done -> skip.
+[14:34:22] Point 130/1800 already marked done -> skip.
+[14:34:22] Point 131/1800 already marked done -> skip.
+[14:34:22] Point 132/1800 already marked done -> skip.
+[14:34:22] Point 133/1800 already marked done -> skip.
+[14:34:22] Point 134/1800 already marked done -> skip.
+[14:34:22] Point 135/1800 already marked done -> skip.
+
+#########################################################
+# POINT 136/1800   target = (1.4, 0.4, 1.1)
+#########################################################
+[14:34:22] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[14:34:22] Point 137/1800 already marked done -> skip.
+[14:34:22] Point 138/1800 already marked done -> skip.
+[14:34:22] Point 139/1800 already marked done -> skip.
+[14:34:22] Point 140/1800 already marked done -> skip.
+[14:34:22] Point 141/1800 already marked done -> skip.
+[14:34:22] Point 142/1800 already marked done -> skip.
+[14:34:22] Point 143/1800 already marked done -> skip.
+[14:34:22] Point 144/1800 already marked done -> skip.
+
+#########################################################
+# POINT 145/1800   target = (-0.4, 0.4, 1.1)
+#########################################################
+[14:34:22] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_8
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:34:22] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.185513 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.958645 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.901971 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.413893 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.898230 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 4.058672 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.802359 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.406937 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.163337 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.868167 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.962309 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.343137 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.87034 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:36:05] Tilt scan 1/3: PD theta=10.1225 deg, az=194.477 deg
+[Info] Sending tilt command: theta=10.1225 deg, az=194.477 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 4.727093 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.611467 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.735020 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.376261 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.826073 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.722758 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.571297 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.383004 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.150902 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.526913 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.718400 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.319181 V
+[14:37:48] Tilt scan 2/3: PD theta=12.4077 deg, az=19.5437 deg
+[Info] Sending tilt command: theta=12.4077 deg, az=19.5437 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.468464 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 4.166098 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 2.008318 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.444563 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.956596 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 4.263928 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.921265 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.411685 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.171478 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 4.079842 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 3.123714 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.353110 V
+[14:39:31] Tilt scan 3/3: PD theta=3.74571 deg, az=270.267 deg
+[Info] Sending tilt command: theta=3.74571 deg, az=270.267 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 5.218943 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 3.983751 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 1.913562 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.417128 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.904684 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 4.088302 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.819644 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.412541 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.166892 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 3.893733 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.985241 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.348662 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:41:14] POINT 145/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 146/1800   target = (-0.6, 0.4, 1.1)
+#########################################################
+[14:41:14] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_9
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:41:14] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.231406 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.789470 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.885122 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.203254 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.459353 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.354542 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.154735 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.363552 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.114912 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.385242 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.780959 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.276767 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.95411 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:42:57] Tilt scan 1/3: PD theta=6.78727 deg, az=335.122 deg
+[Info] Sending tilt command: theta=6.78727 deg, az=335.122 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.483229 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.999882 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.949707 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.219565 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.492832 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.606524 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 3.382413 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.383415 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.122956 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.567826 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.916701 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.294985 V
+[14:44:40] Tilt scan 2/3: PD theta=2.38877 deg, az=186.898 deg
+[Info] Sending tilt command: theta=2.38877 deg, az=186.898 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.048227 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.628591 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.835079 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.192710 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.438065 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.174438 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.980909 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.346573 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.108940 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.248042 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.688174 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.262970 V
+[14:46:23] Tilt scan 3/3: PD theta=13.7545 deg, az=225.805 deg
+[Info] Sending tilt command: theta=13.7545 deg, az=225.805 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 2.976941 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.576289 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.818396 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.186015 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.417714 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.100434 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 2.923785 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.358416 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.115638 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.200253 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.640686 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.271719 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:48:06] POINT 146/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 147/1800   target = (-0.8, 0.4, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 148/1800   target = (-1, 0.4, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 149/1800   target = (-1.2, 0.4, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 150/1800   target = (-1.4, 0.4, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 151/1800   target = (-1.4, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 152/1800   target = (-1.2, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 153/1800   target = (-1, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 154/1800   target = (-0.8, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 155/1800   target = (-0.6, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 156/1800   target = (-0.4, 0.6, 1.1)
+#########################################################
+[14:48:06] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_10
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:48:06] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.511388 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.111782 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.912054 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.311866 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 1.122599 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.974028 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.668899 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.289406 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.078931 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.284919 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 3.277699 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.144117 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.49674 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:49:49] Tilt scan 1/3: PD theta=12.6436 deg, az=112.836 deg
+[Info] Sending tilt command: theta=12.6436 deg, az=112.836 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 2.712170 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.628801 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.711531 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.248572 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.905064 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.101532 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.298402 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.224927 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.062745 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.765407 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.570666 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.111366 V
+[14:51:31] Tilt scan 2/3: PD theta=0.994499 deg, az=358.447 deg
+[Info] Sending tilt command: theta=0.994499 deg, az=358.447 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.440722 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 2.067464 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.893175 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.306729 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 1.106239 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.901673 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.635615 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.283018 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.077516 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.238050 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 3.220855 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.140226 V
+[14:53:14] Tilt scan 3/3: PD theta=6.15371 deg, az=60.0615 deg
+[Info] Sending tilt command: theta=6.15371 deg, az=60.0615 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 3.211406 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.927057 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.835125 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.291085 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 1.045854 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.651861 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.526356 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.260527 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.071400 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 2.088421 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 3.018537 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.128604 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[14:54:57] POINT 156/1800 COMPLETED and marked done in the positions file.
+[14:54:57] Point 157/1800 already marked done -> skip.
+[14:54:57] Point 158/1800 already marked done -> skip.
+[14:54:57] Point 159/1800 already marked done -> skip.
+[14:54:57] Point 160/1800 already marked done -> skip.
+[14:54:57] Point 161/1800 already marked done -> skip.
+[14:54:57] Point 162/1800 already marked done -> skip.
+[14:54:57] Point 163/1800 already marked done -> skip.
+[14:54:57] Point 164/1800 already marked done -> skip.
+[14:54:57] Point 165/1800 already marked done -> skip.
+[14:54:57] Point 166/1800 already marked done -> skip.
+
+#########################################################
+# POINT 167/1800   target = (1.2, 0.8, 1.1)
+#########################################################
+[14:54:57] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[14:54:57] Point 168/1800 already marked done -> skip.
+[14:54:57] Point 169/1800 already marked done -> skip.
+[14:54:57] Point 170/1800 already marked done -> skip.
+[14:54:57] Point 171/1800 already marked done -> skip.
+[14:54:57] Point 172/1800 already marked done -> skip.
+[14:54:57] Point 173/1800 already marked done -> skip.
+[14:54:57] Point 174/1800 already marked done -> skip.
+[14:54:57] Point 175/1800 already marked done -> skip.
+
+#########################################################
+# POINT 176/1800   target = (-0.6, 0.8, 1.1)
+#########################################################
+[14:54:57] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_11
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[14:54:57] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.542632 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.829529 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.295904 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.131292 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.583461 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.803626 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.213681 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.169758 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.062834 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.850449 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.046766 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.071192 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.96876 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[14:56:40] Tilt scan 1/3: PD theta=2.47962 deg, az=294.476 deg
+[Info] Sending tilt command: theta=2.47962 deg, az=294.476 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.573069 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.845143 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.300953 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.133852 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.594055 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.859490 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.235904 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.172903 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.064204 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.866534 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.087974 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.072344 V
+[14:58:23] Tilt scan 2/3: PD theta=10.1592 deg, az=317.656 deg
+[Info] Sending tilt command: theta=10.1592 deg, az=317.656 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.895828 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 1.012440 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.354865 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.157707 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.701976 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 3.428600 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.469297 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.199904 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.076093 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 1.039544 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.501364 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.083574 V
+[15:00:06] Tilt scan 3/3: PD theta=7.7639 deg, az=221.232 deg
+[Info] Sending tilt command: theta=7.7639 deg, az=221.232 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.485766 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.803566 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.287010 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.126186 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.558353 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.704560 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 1.183693 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.174472 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.064263 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.821160 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.969699 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.074890 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[15:01:49] POINT 176/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 177/1800   target = (-0.8, 0.8, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 178/1800   target = (-1, 0.8, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 179/1800   target = (-1.2, 0.8, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 180/1800   target = (-1.4, 0.8, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 181/1800   target = (-1.4, 1, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 182/1800   target = (-1.2, 1, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 183/1800   target = (-1, 1, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 184/1800   target = (-0.8, 1, 1.1)
+#########################################################
+[15:01:49] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_12
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[15:01:49] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.672294 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.335342 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.150430 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.074787 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.306856 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.746721 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.768306 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.110662 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.051742 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.313350 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.156954 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.055749 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 1.05690 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[15:03:32] Tilt scan 1/3: PD theta=4.97031 deg, az=322.611 deg
+[Info] Sending tilt command: theta=4.97031 deg, az=322.611 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.758171 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.372479 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.164486 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.081015 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.341731 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.971979 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.857810 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.118074 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.054825 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.348213 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.305859 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.058091 V
+[15:05:15] Tilt scan 2/3: PD theta=3.15557 deg, az=189.406 deg
+[Info] Sending tilt command: theta=3.15557 deg, az=189.406 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.591356 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.299748 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.137643 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.068836 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.275382 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.534242 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.683162 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.104027 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.049550 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.280331 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.016242 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.054000 V
+[15:06:58] Tilt scan 3/3: PD theta=9.05613 deg, az=325.104 deg
+[Info] Sending tilt command: theta=9.05613 deg, az=325.104 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.887273 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.430062 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.185576 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.090616 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.390090 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.309022 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.996996 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.132011 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.061232 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.401903 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.526861 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.063497 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[15:08:41] POINT 184/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 185/1800   target = (-0.6, 1, 1.1)
+#########################################################
+[15:08:41] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_13
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[15:08:41] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.986804 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.415268 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.197373 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.116889 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.588242 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.195707 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.679131 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.101503 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.054422 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.459293 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.696098 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.057199 V
+  Anti-stuck check PASSED: max |dV| vs the previous point = 0.53914 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[15:10:24] Tilt scan 1/3: PD theta=14.7969 deg, az=326.016 deg
+[Info] Sending tilt command: theta=14.7969 deg, az=326.016 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.347710 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.551186 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.255551 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.153075 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.787165 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.986682 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.894887 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.122850 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.071200 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.614843 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.307965 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.070273 V
+[15:12:07] Tilt scan 2/3: PD theta=10.2559 deg, az=178.844 deg
+[Info] Sending tilt command: theta=10.2559 deg, az=178.844 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 0.746492 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.324750 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.159775 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.094333 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.455682 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 1.666646 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.535642 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.089663 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.049006 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.356290 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 1.285081 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.053360 V
+[15:13:50] Tilt scan 3/3: PD theta=10.2595 deg, az=299.121 deg
+[Info] Sending tilt command: theta=10.2595 deg, az=299.121 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = 1.271929 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = 0.524554 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = 0.243132 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = 0.143197 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = 0.740624 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = 2.822665 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = 0.856393 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = 0.122608 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = 0.067225 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = 0.582615 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = 2.177842 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = 0.069030 V
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[15:15:33] POINT 185/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 186/1800   target = (-0.4, 1, 1.1)
+#########################################################
+[15:15:33] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_14
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[15:15:33] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -3.978821 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -3.834480 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -3.770018 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -3.767867 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -3.850734 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -4.094458 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -5.258252 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -7.893256 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.522791 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the vertical {K} scan (rep 1) are below 0.08 V (max = -3.7679 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+  Anti-stuck check PASSED: max |dV| vs the previous point = 12.32094 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[15:17:16] Tilt scan 1/3: PD theta=10.5498 deg, az=40.4891 deg
+[Info] Sending tilt command: theta=10.5498 deg, az=40.4891 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #1 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+[15:18:59] Tilt scan 2/3: PD theta=4.83385 deg, az=179.847 deg
+[Info] Sending tilt command: theta=4.83385 deg, az=179.847 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #2 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+[15:20:42] Tilt scan 3/3: PD theta=14.2291 deg, az=48.0055 deg
+[Info] Sending tilt command: theta=14.2291 deg, az=48.0055 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #3 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[15:22:25] POINT 186/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 187/1800   target = (-0.2, 1, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[15:22:25] Point 188/1800 already marked done -> skip.
+[15:22:25] Point 189/1800 already marked done -> skip.
+[15:22:25] Point 190/1800 already marked done -> skip.
+[15:22:25] Point 191/1800 already marked done -> skip.
+[15:22:25] Point 192/1800 already marked done -> skip.
+[15:22:25] Point 193/1800 already marked done -> skip.
+[15:22:25] Point 194/1800 already marked done -> skip.
+[15:22:25] Point 195/1800 already marked done -> skip.
+[15:22:25] Point 196/1800 already marked done -> skip.
+[15:22:25] Point 197/1800 already marked done -> skip.
+
+#########################################################
+# POINT 198/1800   target = (1, 1.2, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+[15:22:25] Point 199/1800 already marked done -> skip.
+[15:22:25] Point 200/1800 already marked done -> skip.
+[15:22:25] Point 201/1800 already marked done -> skip.
+[15:22:25] Point 202/1800 already marked done -> skip.
+
+#########################################################
+# POINT 203/1800   target = (0, 1.2, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 204/1800   target = (-0.2, 1.2, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 205/1800   target = (-0.4, 1.2, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> NOT REACHABLE (server: 'unobtainable'). Skipping point.
+
+#########################################################
+# POINT 206/1800   target = (-0.6, 1.2, 1.1)
+#########################################################
+[15:22:25] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_15
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[15:22:25] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the vertical {K} scan (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+  Anti-stuck check PASSED: max |dV| vs the previous point = 6.85697 V (> 0.01 V) -> the robot moved.
+  STAGE 1 done (vertical {K}).
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[15:24:08] Tilt scan 1/3: PD theta=13.6812 deg, az=54.0609 deg
+[Info] Sending tilt command: theta=13.6812 deg, az=54.0609 deg...
+    [tilt#1 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#1 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #1 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+[15:25:51] Tilt scan 2/3: PD theta=12.6279 deg, az=342.572 deg
+[Info] Sending tilt command: theta=12.6279 deg, az=342.572 deg...
+    [tilt#2 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#2 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #2 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+[15:27:34] Tilt scan 3/3: PD theta=13.3171 deg, az=241.664 deg
+[Info] Sending tilt command: theta=13.3171 deg, az=241.664 deg...
+    [tilt#3 rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [tilt#3 rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the tilt {K} scan #3 (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+  STAGE 2 done (tilt {K}).
+[Info] Sending command for receiver to face the transmitter (finish)...
+[15:29:17] POINT 206/1800 COMPLETED and marked done in the positions file.
+
+#########################################################
+# POINT 207/1800   target = (-0.8, 1.2, 1.1)
+#########################################################
+[15:29:17] Moving receiver to target...
+  -> reachable.
+  point_id = 20261117_134611_16
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith) ---
+[15:29:17] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+    [vertical rep 1/1] LED orient 1/12 (nt_incl=16, nt_az=90)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 2/12 (nt_incl=16, nt_az=210)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 3/12 (nt_incl=16, nt_az=330)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 4/12 (nt_incl=60, nt_az=0)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 5/12 (nt_incl=64, nt_az=60)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 6/12 (nt_incl=64, nt_az=120)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 7/12 (nt_incl=60, nt_az=180)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 8/12 (nt_incl=64, nt_az=240)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 9/12 (nt_incl=64, nt_az=300)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 10/12 (nt_incl=0, nt_az=0)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 11/12 (nt_incl=60, nt_az=90)  ->  V = -10.624842 V
+    [vertical rep 1/1] LED orient 12/12 (nt_incl=60, nt_az=270)  ->  V = -10.624842 V
+  [WARNING] All 12 readings of the vertical {K} scan (rep 1) are below 0.08 V (max = -10.6248 V). The LED may be OFF (not switched back on after V_dark). Non-blocking warning.
+
+
+#############################################################################
+#                                                                           #
+#      W A R N I N G  -  T H E   R O B O T   D I D   N O T   M O V E        #
+#                                                                           #
+#############################################################################
+
+  THE CAMPAIGN IS NOW PAUSED. NOTHING HAS BEEN WRITTEN TO master.csv YET:
+  what happens to the rows just measured depends on your choice below.
+
+  WHAT WAS DETECTED
+  -----------------
+  The vertical {K} scan just measured at POINT 207/1800
+  is IDENTICAL to the one measured at the previous point (point 206, 20261117_134611_15).
+
+  WHERE THE RECEIVER IS
+  ---------------------
+    commanded target for THIS point : (-0.8, 1.2, 1.1)
+    >>>  PD IS STILL STUCK AT       : (-0.6, 1.2, 1.1)  <<<
+    i.e. the previous point's position: the receiver never left it.
+
+    max |dV| between both scans : 0.00000 V
+    tolerance                   : 0.01000 V
+
+  If the photodiode had really travelled to a new position, the 12
+  voltages would have changed by tens of mV at least. Reading the same
+  vector twice means the PD is STILL PHYSICALLY AT THE PREVIOUS POINT.
+
+  MOST LIKELY CAUSE
+  -----------------
+  The UR5 is in PROTECTIVE STOP (e.g. the arm touched itself). This is
+  silent from here: the Python server keeps answering 'reachable' and
+  keeps returning a pose, because the pose it reports is the COMMANDED
+  one, not the measured one. So the campaign would happily keep
+  re-measuring the same physical location for hours.
+
+  WHAT TO DO BEFORE CONTINUING
+  ----------------------------
+   1. Look at the UR5 teach pendant and clear the protective stop.
+   2. Check that the arm is not colliding with itself or the structure.
+   3. Make sure the Python server is STILL RUNNING (do not restart it:
+      this program keeps the same socket open).
+   4. Leave the LED ON and do not touch the gimbal.
+
+  OPTIONS
+  -------
+   [C] CONTINUE - I fixed the robot. Re-measure THIS point (207) from the
+                  start and then carry on with the rest of the campaign.
+                  The 12 suspect row(s) are discarded, not saved.
+   [A] ACCEPT ANYWAY - I checked the robot and there is NO error: it really
+                  did move, so this is a FALSE POSITIVE. Keep the 12 row(s)
+                  just measured, save them to master.csv and carry on with
+                  the campaign. Use this ONLY after checking with your own
+                  eyes that the PD is at the commanded target above.
+   [N] DO NOT CONTINUE - stop here. The point is left NOT done, so the
+                  next run resumes exactly at this point with 'C'.
+
+  Your choice (C = re-measure / A = accept anyway / N = stop): 
+  -> CONTINUE: discarding the 12 suspect row(s) and re-measuring point 207.
+[16:12:36] Re-sending the target to the robot...
+  [WARNING] server answered '' instead of 'reachable'. Watch the next readings closely.
+
+--- STAGE 1/2: Vertical baseline scan {K} (PD -> zenith)   [RETRY 1] ---
+[16:12:36] Setting PD to vertical...
+[Info] Sending command for receiver to face upward (vertical)...
+  [WARN] Invalid vertical pose; skipping STAGE 1.
+
+--- STAGE 2/2: Random-tilt scans {K} (PD tilted) ---
+[16:12:36] Tilt scan 1/3: PD theta=11.2063 deg, az=166.588 deg
+[Info] Sending tilt command: theta=11.2063 deg, az=166.588 deg...
+Send failed: 10053
